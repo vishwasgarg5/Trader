@@ -5,7 +5,7 @@
     "archive_path": "data/reference/source_documents/nifty50_constituent_snapshots/nifty50_current_f5ba4027d935ae72.csv",
     "bytes": 3344,
     "content_type": "text/csv",
-    "retrieved_at_ist": "2026-11-28T17:40:40.050610+05:30",
+    "retrieved_at_ist": "2026-11-29T17:54:16.712938+05:30",
     "row_count": 50,
     "sha256": "f5ba4027d935ae72879d5c24bbebf0e8439ec8ed504ffdf4175fde69206244b3",
     "source_url": "https://nsearchives.nseindia.com/content/indices/ind_nifty50list.csv",
@@ -70,7 +70,7 @@
           "content_length": "3344",
           "content_type": "text/csv",
           "final_url": "https://nsearchives.nseindia.com/content/indices/ind_nifty50list.csv",
-          "finished_at_utc": "2026-11-28T12:10:48.341378+00:00",
+          "finished_at_utc": "2026-11-29T12:24:24.979662+00:00",
           "http_status": 200,
           "ok": true,
           "partial_bytes_before": 0,
@@ -79,26 +79,26 @@
             "https://nsearchives.nseindia.com/content/indices/ind_nifty50list.csv"
           ],
           "sha256": "f5ba4027d935ae72879d5c24bbebf0e8439ec8ed504ffdf4175fde69206244b3",
-          "started_at_utc": "2026-11-28T12:10:47.967327+00:00"
+          "started_at_utc": "2026-11-29T12:24:24.543521+00:00"
         }
       ],
       "bytes": 3344,
       "content_type": "text/csv",
       "egress_ip": {
-        "checked_at_utc": "2026-11-28T12:10:47.841827+00:00",
+        "checked_at_utc": "2026-11-29T12:24:24.483183+00:00",
         "http_status": 200,
-        "ip": "20.168.119.89",
+        "ip": "20.109.95.73",
         "service": "https://api.ipify.org?format=json"
       },
       "final_url": "https://nsearchives.nseindia.com/content/indices/ind_nifty50list.csv",
-      "finished_at_utc": "2026-11-28T12:10:48.341398+00:00",
+      "finished_at_utc": "2026-11-29T12:24:24.979679+00:00",
       "http_status": 200,
       "redirect_chain": [
         "https://nsearchives.nseindia.com/content/indices/ind_nifty50list.csv"
       ],
       "requested_url": "https://nsearchives.nseindia.com/content/indices/ind_nifty50list.csv",
       "sha256": "f5ba4027d935ae72879d5c24bbebf0e8439ec8ed504ffdf4175fde69206244b3",
-      "started_at_utc": "2026-11-28T12:10:47.841817+00:00",
+      "started_at_utc": "2026-11-29T12:24:24.483175+00:00",
       "status": "FETCHED_AND_VALIDATED"
     },
     "unique_symbol_count": 50,
@@ -125,46 +125,46 @@
   "promotion_eligible": false,
   "records": [
     {
-      "archive_path": "data/reference/source_documents/weekly_market_pages/bse_announcements_4a40b368a5a3539c.html",
-      "bytes": 17100,
+      "archive_path": "data/reference/source_documents/weekly_market_pages/bse_announcements_e22fd4498267c573.html",
+      "bytes": 17112,
       "evidence_status": "OFFICIAL_LANDING_PAGE_BYTES_ARCHIVED",
       "http_content_type": "text/html",
       "http_last_modified": null,
       "links": [],
       "publisher": "BSE",
-      "retrieved_at_ist": "2026-11-28T17:40:40.050610+05:30",
+      "retrieved_at_ist": "2026-11-29T17:54:16.712938+05:30",
       "semantic_review_status": "NOT_REVIEWED",
-      "sha256": "4a40b368a5a3539c8c05796c912684a41b8fae1c2eb647ae39d71e6a2de21c38",
+      "sha256": "e22fd4498267c57346557953d7327056d577de60c7a0d7600370536acda35073",
       "source_id": "BSE_ANNOUNCEMENTS",
       "source_url": "https://www.bseindia.com/corporates/ann.html",
       "visible_link_count": 0
     },
     {
-      "archive_path": "data/reference/source_documents/weekly_market_pages/bse_corporate_actions_4b1507f99cd08087.html",
-      "bytes": 17100,
+      "archive_path": "data/reference/source_documents/weekly_market_pages/bse_corporate_actions_caba92c6c03f7fb7.html",
+      "bytes": 17112,
       "evidence_status": "OFFICIAL_LANDING_PAGE_BYTES_ARCHIVED",
       "http_content_type": "text/html",
       "http_last_modified": null,
       "links": [],
       "publisher": "BSE",
-      "retrieved_at_ist": "2026-11-28T17:40:40.050610+05:30",
+      "retrieved_at_ist": "2026-11-29T17:54:16.712938+05:30",
       "semantic_review_status": "NOT_REVIEWED",
-      "sha256": "4b1507f99cd080878cd58061c499b53ed3e5328b02d55ef612dc83e728b4e709",
+      "sha256": "caba92c6c03f7fb7c44c47aeab10a82e05051770961b3738b4dd9090382611c3",
       "source_id": "BSE_CORPORATE_ACTIONS",
       "source_url": "https://www.bseindia.com/corporates/corporate_act.html",
       "visible_link_count": 0
     },
     {
-      "archive_path": "data/reference/source_documents/weekly_market_pages/bse_notices_circulars_c6e6f175c0a2ceb1.html",
-      "bytes": 17100,
+      "archive_path": "data/reference/source_documents/weekly_market_pages/bse_notices_circulars_f922bdd092242a28.html",
+      "bytes": 17112,
       "evidence_status": "OFFICIAL_LANDING_PAGE_BYTES_ARCHIVED",
       "http_content_type": "text/html",
       "http_last_modified": null,
       "links": [],
       "publisher": "BSE",
-      "retrieved_at_ist": "2026-11-28T17:40:40.050610+05:30",
+      "retrieved_at_ist": "2026-11-29T17:54:16.712938+05:30",
       "semantic_review_status": "NOT_REVIEWED",
-      "sha256": "c6e6f175c0a2ceb1d40879007c42c061a40be3f626e1bff38c31a5ec17b10292",
+      "sha256": "f922bdd092242a28757680dc2ad90aae6a4ec2aaac43ebd8051f658cd558f6a7",
       "source_id": "BSE_NOTICES_CIRCULARS",
       "source_url": "https://www.bseindia.com/markets/MarketInfo/NoticesCirculars.aspx",
       "visible_link_count": 0
@@ -2014,7 +2014,7 @@
         }
       ],
       "publisher": "NSE_INDICES",
-      "retrieved_at_ist": "2026-11-28T17:40:40.050610+05:30",
+      "retrieved_at_ist": "2026-11-29T17:54:16.712938+05:30",
       "semantic_review_status": "NOT_REVIEWED",
       "sha256": "298b9a135d3b6d289da84d5f609440fba64d502f6b1ff33afcc14bad6db624c9",
       "source_id": "NIFTY_INDICES_HISTORICAL_DATA",
@@ -3958,7 +3958,7 @@
         }
       ],
       "publisher": "NSE_INDICES",
-      "retrieved_at_ist": "2026-11-28T17:40:40.050610+05:30",
+      "retrieved_at_ist": "2026-11-29T17:54:16.712938+05:30",
       "semantic_review_status": "NOT_REVIEWED",
       "sha256": "111c5b58fd0ac60c6db2f94ca3b4d35533a20d835481aade3b7dcb7337b53cad",
       "source_id": "NIFTY_INDICES_NIFTY50_PROFILE",
@@ -5794,7 +5794,7 @@
         }
       ],
       "publisher": "NSE_INDICES",
-      "retrieved_at_ist": "2026-11-28T17:40:40.050610+05:30",
+      "retrieved_at_ist": "2026-11-29T17:54:16.712938+05:30",
       "semantic_review_status": "NOT_REVIEWED",
       "sha256": "9f78b0b9e0cf54f2d95a4c049e4a62e455f08e579264cadead71efa2c7d3dabc",
       "source_id": "NIFTY_INDICES_RECONSTITUTION_CALENDAR",
@@ -5803,7 +5803,7 @@
     }
   ],
   "research_status": "RESEARCH_HOLD",
-  "run_at_ist": "2026-11-28T17:40:40.050610+05:30",
+  "run_at_ist": "2026-11-29T17:54:16.712938+05:30",
   "schema_version": 1,
   "scope": {
     "exchange_wide_sources": [
@@ -5836,7 +5836,7 @@
     {
       "error": "ValueError: URL must use HTTPS and an explicitly allowlisted official host",
       "publisher": "NSE",
-      "retrieved_at_ist": "2026-11-28T17:40:40.050610+05:30",
+      "retrieved_at_ist": "2026-11-29T17:54:16.712938+05:30",
       "source_id": "NSE_NIFTY50_PROFILE",
       "source_url": "https://betanseapi.nseindia.com/static/products-services/indices-nifty50-index",
       "status": "SOURCE_UNAVAILABLE_OR_UNPARSEABLE"
@@ -5844,7 +5844,7 @@
     {
       "error": "FetchError: ValueError: URL must use HTTPS and an explicitly allowlisted official host",
       "publisher": "NSE",
-      "retrieved_at_ist": "2026-11-28T17:40:40.050610+05:30",
+      "retrieved_at_ist": "2026-11-29T17:54:16.712938+05:30",
       "source_id": "NSE_ANNOUNCEMENTS",
       "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
       "status": "SOURCE_UNAVAILABLE_OR_UNPARSEABLE"
@@ -5852,31 +5852,7 @@
     {
       "error": "FetchError: ValueError: URL must use HTTPS and an explicitly allowlisted official host",
       "publisher": "NSE",
-      "retrieved_at_ist": "2026-11-28T17:40:40.050610+05:30",
-      "source_id": "NSE_CORPORATE_ACTIONS",
-      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
-      "status": "SOURCE_UNAVAILABLE_OR_UNPARSEABLE"
-    },
-    {
-      "error": "FetchError: ValueError: URL must use HTTPS and an explicitly allowlisted official host",
-      "publisher": "NSE",
-      "retrieved_at_ist": "2026-11-28T17:40:40.050610+05:30",
-      "source_id": "NSE_CORPORATE_FILINGS_DASHBOARD",
-      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-application",
-      "status": "SOURCE_UNAVAILABLE_OR_UNPARSEABLE"
-    },
-    {
-      "error": "FetchError: ValueError: URL must use HTTPS and an explicitly allowlisted official host",
-      "publisher": "NSE",
-      "retrieved_at_ist": "2026-11-28T17:40:40.050610+05:30",
-      "source_id": "NSE_BUYBACKS",
-      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-daily-buy-back",
-      "status": "SOURCE_UNAVAILABLE_OR_UNPARSEABLE"
-    },
-    {
-      "error": "FetchError: ValueError: URL must use HTTPS and an explicitly allowlisted official host",
-      "publisher": "NSE",
-      "retrieved_at_ist": "2026-11-28T17:40:40.050610+05:30",
+      "retrieved_at_ist": "2026-11-29T17:54:16.712938+05:30",
       "source_id": "NSE_HOLIDAYS",
       "source_url": "https://www.nseindia.com/resources/exchange-communication-holidays",
       "status": "SOURCE_UNAVAILABLE_OR_UNPARSEABLE"
@@ -5884,9 +5860,33 @@
     {
       "error": "FetchError: ValueError: URL must use HTTPS and an explicitly allowlisted official host",
       "publisher": "NSE",
-      "retrieved_at_ist": "2026-11-28T17:40:40.050610+05:30",
+      "retrieved_at_ist": "2026-11-29T17:54:16.712938+05:30",
+      "source_id": "NSE_CORPORATE_FILINGS_DASHBOARD",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-application",
+      "status": "SOURCE_UNAVAILABLE_OR_UNPARSEABLE"
+    },
+    {
+      "error": "FetchError: ValueError: URL must use HTTPS and an explicitly allowlisted official host",
+      "publisher": "NSE",
+      "retrieved_at_ist": "2026-11-29T17:54:16.712938+05:30",
+      "source_id": "NSE_CORPORATE_ACTIONS",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
+      "status": "SOURCE_UNAVAILABLE_OR_UNPARSEABLE"
+    },
+    {
+      "error": "FetchError: ValueError: URL must use HTTPS and an explicitly allowlisted official host",
+      "publisher": "NSE",
+      "retrieved_at_ist": "2026-11-29T17:54:16.712938+05:30",
       "source_id": "NSE_EXCHANGE_CIRCULARS",
       "source_url": "https://www.nseindia.com/resources/exchange-communication-circulars",
+      "status": "SOURCE_UNAVAILABLE_OR_UNPARSEABLE"
+    },
+    {
+      "error": "FetchError: ValueError: URL must use HTTPS and an explicitly allowlisted official host",
+      "publisher": "NSE",
+      "retrieved_at_ist": "2026-11-29T17:54:16.712938+05:30",
+      "source_id": "NSE_BUYBACKS",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-daily-buy-back",
       "status": "SOURCE_UNAVAILABLE_OR_UNPARSEABLE"
     }
   ]
