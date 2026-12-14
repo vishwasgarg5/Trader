@@ -80,12 +80,9 @@
       "capture_timestamp": "20180530101725",
       "cdx_digest": "2UIWHAOLNRA4AABGUMZA6DYYNADM6QRA",
       "cdx_sha1_verified": true,
-      "fetch_attempts": 3,
+      "fetch_attempts": 1,
       "original_url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty50list.csv",
-      "retry_wait_seconds": [
-        10,
-        30
-      ],
+      "retry_wait_seconds": [],
       "sha256": "1300ed616e536040b1379e1151383581bfe10c9fd100bb410e46f4a67f2e678d",
       "status": "50_CONSTITUENT_SNAPSHOT_CANDIDATE_PENDING_REVIEW",
       "validation": {
@@ -155,12 +152,9 @@
       "capture_timestamp": "20180929103632",
       "cdx_digest": "GYG2MUVZFF6WE5UCSPAMYLZTRIZGQLZ6",
       "cdx_sha1_verified": true,
-      "fetch_attempts": 3,
+      "fetch_attempts": 1,
       "original_url": "http://www.niftyindices.com:80/IndexConstituent/ind_nifty50list.csv",
-      "retry_wait_seconds": [
-        10,
-        30
-      ],
+      "retry_wait_seconds": [],
       "sha256": "ab2ba82a0eb5e4deb890cec8ebecaf4644a4ca695ebc688dbaec4d580f14e236",
       "status": "50_CONSTITUENT_SNAPSHOT_CANDIDATE_PENDING_REVIEW",
       "validation": {
@@ -230,12 +224,9 @@
       "capture_timestamp": "20210903113122",
       "cdx_digest": "6YOZFIZCBSMSN3VOD74HSIPAZQXMUNOX",
       "cdx_sha1_verified": true,
-      "fetch_attempts": 3,
+      "fetch_attempts": 1,
       "original_url": "https://archives.nseindia.com/content/indices/ind_nifty50list.csv",
-      "retry_wait_seconds": [
-        10,
-        30
-      ],
+      "retry_wait_seconds": [],
       "sha256": "ebf5372eba6be1318abe3d6b143af2280bb8d996b41bee7ee8d8c7b47912f646",
       "status": "50_CONSTITUENT_SNAPSHOT_CANDIDATE_PENDING_REVIEW",
       "validation": {
@@ -305,11 +296,9 @@
       "capture_timestamp": "20230126060250",
       "cdx_digest": "ANH7FADPYCSUVTKEIBGA2ARDQJYFEKB5",
       "cdx_sha1_verified": true,
-      "fetch_attempts": 2,
+      "fetch_attempts": 1,
       "original_url": "https://archives.nseindia.com/content/indices/ind_nifty50list.csv",
-      "retry_wait_seconds": [
-        10
-      ],
+      "retry_wait_seconds": [],
       "sha256": "6291c898e93077ba72aa42e9b10c8a49ea259a3c541ed98f24445f36ece16397",
       "status": "50_CONSTITUENT_SNAPSHOT_CANDIDATE_PENDING_REVIEW",
       "validation": {
@@ -534,11 +523,9 @@
       "capture_timestamp": "20210615183523",
       "cdx_digest": "6YOZFIZCBSMSN3VOD74HSIPAZQXMUNOX",
       "cdx_sha1_verified": true,
-      "fetch_attempts": 2,
+      "fetch_attempts": 1,
       "original_url": "https://www.niftyindices.com/IndexConstituent/ind_nifty50list.csv",
-      "retry_wait_seconds": [
-        10
-      ],
+      "retry_wait_seconds": [],
       "sha256": "ebf5372eba6be1318abe3d6b143af2280bb8d996b41bee7ee8d8c7b47912f646",
       "status": "50_CONSTITUENT_SNAPSHOT_CANDIDATE_PENDING_REVIEW",
       "validation": {
@@ -680,9 +667,11 @@
       "capture_timestamp": "20240524073805",
       "cdx_digest": "OOKVMLPTG4NXLNGPK6NU5BBFKBIP4OVR",
       "cdx_sha1_verified": true,
-      "fetch_attempts": 1,
+      "fetch_attempts": 2,
       "original_url": "https://www.niftyindices.com/IndexConstituent/ind_nifty50list.csv",
-      "retry_wait_seconds": [],
+      "retry_wait_seconds": [
+        10
+      ],
       "sha256": "04e18d679f517fcad1eae56b80c97f45616f78214e5ab517b28254de72e2c51f",
       "status": "50_CONSTITUENT_SNAPSHOT_CANDIDATE_PENDING_REVIEW",
       "validation": {
@@ -834,7 +823,7 @@
       "archive_path": "data/reference/wayback_cdx/db3b5f01dd638bd1.json",
       "bytes_received": 1216,
       "http_status": 200,
-      "retrieved_at_utc": "2026-12-11T21:54:52.262120+00:00",
+      "retrieved_at_utc": "2026-12-14T17:29:04.227843+00:00",
       "row_count": 7,
       "sha256": "db3b5f01dd638bd1b8460a0ed1ba8bee9e9fe246c97f08c0dedf5d08214d6e2b",
       "status": "CDX_METADATA_ARCHIVED",
@@ -844,7 +833,7 @@
       "archive_path": "data/reference/wayback_cdx/db3b5f01dd638bd1.json",
       "bytes_received": 1216,
       "http_status": 200,
-      "retrieved_at_utc": "2026-12-11T21:54:54.391870+00:00",
+      "retrieved_at_utc": "2026-12-14T17:29:04.349775+00:00",
       "row_count": 7,
       "sha256": "db3b5f01dd638bd1b8460a0ed1ba8bee9e9fe246c97f08c0dedf5d08214d6e2b",
       "status": "CDX_METADATA_ARCHIVED",
@@ -854,7 +843,7 @@
       "archive_path": "data/reference/wayback_cdx/0c480c5a0b6bf2ad.json",
       "bytes_received": 232,
       "http_status": 200,
-      "retrieved_at_utc": "2026-12-11T21:56:25.047034+00:00",
+      "retrieved_at_utc": "2026-12-14T17:29:12.671457+00:00",
       "row_count": 1,
       "sha256": "0c480c5a0b6bf2ad6bb7270e260c17ab5fac325c10dc0157f50aa21f0502bf42",
       "status": "CDX_METADATA_ARCHIVED",
@@ -864,7 +853,7 @@
       "archive_path": "data/reference/wayback_cdx/cb96454d483cfbb7.json",
       "bytes_received": 657,
       "http_status": 200,
-      "retrieved_at_utc": "2026-12-11T21:56:25.458362+00:00",
+      "retrieved_at_utc": "2026-12-14T17:29:12.788499+00:00",
       "row_count": 4,
       "sha256": "cb96454d483cfbb722e78658cca465736ddac53cc5e1666cd3377c715893f2c1",
       "status": "CDX_METADATA_ARCHIVED",
@@ -874,7 +863,7 @@
       "archive_path": "data/reference/wayback_cdx/db3b5f01dd638bd1.json",
       "bytes_received": 1216,
       "http_status": 200,
-      "retrieved_at_utc": "2026-12-11T21:57:31.900363+00:00",
+      "retrieved_at_utc": "2026-12-14T17:29:23.283816+00:00",
       "row_count": 7,
       "sha256": "db3b5f01dd638bd1b8460a0ed1ba8bee9e9fe246c97f08c0dedf5d08214d6e2b",
       "status": "CDX_METADATA_ARCHIVED",
@@ -884,7 +873,7 @@
       "archive_path": "data/reference/wayback_cdx/1f8fff1d7d563f57.json",
       "bytes_received": 219,
       "http_status": 200,
-      "retrieved_at_utc": "2026-12-11T21:57:32.187551+00:00",
+      "retrieved_at_utc": "2026-12-14T17:29:23.618465+00:00",
       "row_count": 1,
       "sha256": "1f8fff1d7d563f5714e5194883a3a2816c81a7b1a45bd3ec5531af553573c603",
       "status": "CDX_METADATA_ARCHIVED",
@@ -894,7 +883,7 @@
       "archive_path": "data/reference/wayback_cdx/db3b5f01dd638bd1.json",
       "bytes_received": 1216,
       "http_status": 200,
-      "retrieved_at_utc": "2026-12-11T21:57:46.918636+00:00",
+      "retrieved_at_utc": "2026-12-14T17:29:39.371484+00:00",
       "row_count": 7,
       "sha256": "db3b5f01dd638bd1b8460a0ed1ba8bee9e9fe246c97f08c0dedf5d08214d6e2b",
       "status": "CDX_METADATA_ARCHIVED",
@@ -904,7 +893,7 @@
       "archive_path": "data/reference/wayback_cdx/af65c68dabc69f78.json",
       "bytes_received": 8351,
       "http_status": 200,
-      "retrieved_at_utc": "2026-12-11T21:58:52.316018+00:00",
+      "retrieved_at_utc": "2026-12-14T17:30:41.546437+00:00",
       "row_count": 53,
       "sha256": "af65c68dabc69f78cb468cec62ba5e138376d3fd54bcec004f1dedcc5f5c0541",
       "status": "CDX_METADATA_ARCHIVED",
@@ -914,7 +903,7 @@
       "archive_path": "data/reference/wayback_cdx/8f70779bda5ad872.json",
       "bytes_received": 37519,
       "http_status": 200,
-      "retrieved_at_utc": "2026-12-11T21:58:52.611952+00:00",
+      "retrieved_at_utc": "2026-12-14T17:30:44.576350+00:00",
       "row_count": 274,
       "sha256": "8f70779bda5ad8724a7692d6cacec9767a05be8ebb6ad3218542ac5c7a8e5c65",
       "status": "CDX_METADATA_ARCHIVED",
@@ -924,7 +913,7 @@
       "archive_path": "data/reference/wayback_cdx/9b20598f73e5879e.json",
       "bytes_received": 11866,
       "http_status": 200,
-      "retrieved_at_utc": "2026-12-11T21:58:52.980708+00:00",
+      "retrieved_at_utc": "2026-12-14T17:30:44.882937+00:00",
       "row_count": 80,
       "sha256": "9b20598f73e5879e9ec083843abbb4304b99a50a9561cf13d95822221517b33d",
       "status": "CDX_METADATA_ARCHIVED",
@@ -934,7 +923,7 @@
       "archive_path": "data/reference/wayback_cdx/3ffef7952be510b0.json",
       "bytes_received": 386,
       "http_status": 200,
-      "retrieved_at_utc": "2026-12-11T21:58:53.190625+00:00",
+      "retrieved_at_utc": "2026-12-14T17:30:45.087092+00:00",
       "row_count": 2,
       "sha256": "3ffef7952be510b039b1c57a2efaa9bccdeaec9f1bab8c053cd549a93663b60d",
       "status": "CDX_METADATA_ARCHIVED",
@@ -944,7 +933,7 @@
       "archive_path": "data/reference/wayback_cdx/efd2d17465c4436f.json",
       "bytes_received": 663,
       "http_status": 200,
-      "retrieved_at_utc": "2026-12-11T21:58:53.451457+00:00",
+      "retrieved_at_utc": "2026-12-14T17:30:45.344527+00:00",
       "row_count": 4,
       "sha256": "efd2d17465c4436f257243cca2835adc7e02a062e36754fb06717a6768a77f4f",
       "status": "CDX_METADATA_ARCHIVED",
@@ -952,7 +941,7 @@
     }
   ],
   "records_archived": 12,
-  "run_at_utc": "2026-12-11T21:58:53.452190+00:00",
+  "run_at_utc": "2026-12-14T17:30:45.345264+00:00",
   "schema_version": 2,
   "targets_checked": 12
 }
