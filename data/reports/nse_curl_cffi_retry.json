@@ -3,9 +3,9 @@
   "candidate_count": 0,
   "changes_to_model_data": false,
   "egress_ip": {
-    "checked_at_utc": "2026-12-16T14:54:42.130187+00:00",
+    "checked_at_utc": "2026-12-18T11:14:00.617693+00:00",
     "http_status": 200,
-    "ip": "20.84.159.115",
+    "ip": "20.109.87.53",
     "service": "https://api.ipify.org?format=json"
   },
   "failed_count": 0,
@@ -16,14 +16,14 @@
   "promotion_eligible": false,
   "research_status": "RESEARCH_HOLD",
   "results": [],
-  "run_at_utc": "2026-12-16T14:56:22.593030+00:00",
+  "run_at_utc": "2026-12-18T11:15:07.169944+00:00",
   "schema_version": 1,
   "status": "COMPLETE",
   "transport_checks": [
     {
       "bytes_received": 131072,
       "content_type": "application/json",
-      "elapsed_seconds": 1.474,
+      "elapsed_seconds": 0.952,
       "http_status": 200,
       "method": "requests",
       "ok": true,
@@ -32,7 +32,7 @@
     {
       "bytes_received": 131427,
       "content_type": "application/json",
-      "elapsed_seconds": 2.121,
+      "elapsed_seconds": 0.949,
       "http_status": 200,
       "method": "curl_cffi",
       "ok": true,
@@ -41,16 +41,16 @@
     {
       "bytes_received": 131072,
       "content_type": "application/pdf",
-      "elapsed_seconds": 0.678,
+      "elapsed_seconds": 0.384,
       "http_status": 200,
       "method": "requests",
       "ok": true,
       "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty50.pdf"
     },
     {
-      "bytes_received": 137232,
+      "bytes_received": 132606,
       "content_type": "application/pdf",
-      "elapsed_seconds": 0.611,
+      "elapsed_seconds": 0.445,
       "http_status": 200,
       "method": "curl_cffi",
       "ok": true,
