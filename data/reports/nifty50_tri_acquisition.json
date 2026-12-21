@@ -6,7 +6,7 @@
       "last_session": "2018-06-29",
       "raw_response_bytes": 17713,
       "raw_response_path": "data/reference/source_documents/nifty50_tri/nifty50_tri_2018-01-01_2018-06-30.json",
-      "raw_response_sha256": "b1630da2ae33d6bfd8c151a00078c98a8fdf059357da5f0cf00cb322c9983dfb",
+      "raw_response_sha256": "fd5d3d8c5be34c4a72bd8a12512360991ba6ee0c1c1744a1cc57c3c922508d0f",
       "record_count": 124,
       "requested_end": "2018-06-30",
       "requested_start": "2018-01-01"
@@ -16,7 +16,7 @@
       "last_session": "2018-12-31",
       "raw_response_bytes": 17432,
       "raw_response_path": "data/reference/source_documents/nifty50_tri/nifty50_tri_2018-07-01_2018-12-31.json",
-      "raw_response_sha256": "089951e2c4e6621c96e50dba698eac8cee912d3c8899c38be5cfa10c1b59ca71",
+      "raw_response_sha256": "0ee5eaa6a37007f621b59570d8ef3e3317e294e50d4210ff26df94e1ed73d48c",
       "record_count": 122,
       "requested_end": "2018-12-31",
       "requested_start": "2018-07-01"
@@ -26,7 +26,7 @@
       "last_session": "2019-06-28",
       "raw_response_bytes": 17438,
       "raw_response_path": "data/reference/source_documents/nifty50_tri/nifty50_tri_2019-01-01_2019-06-30.json",
-      "raw_response_sha256": "5ca488d90c288d46a8dfc61c468766e29c07c86ec483703a0974a129f7efa852",
+      "raw_response_sha256": "33b43d9871dda65077a0ed2b8d5a28eb5f3bc978738b9bb52d3c9c39bdb52b4f",
       "record_count": 122,
       "requested_end": "2019-06-30",
       "requested_start": "2019-01-01"
@@ -36,7 +36,7 @@
       "last_session": "2019-12-31",
       "raw_response_bytes": 17577,
       "raw_response_path": "data/reference/source_documents/nifty50_tri/nifty50_tri_2019-07-01_2019-12-31.json",
-      "raw_response_sha256": "fb3dc2a34a4bd1a428fbfb6e4a7ee5b516cd4b7486621ac126ed37489e54b29a",
+      "raw_response_sha256": "d9e89468b8f3d4c4b32369cd28cd839499e80b5898fc248356eb04e3ca1cc002",
       "record_count": 123,
       "requested_end": "2019-12-31",
       "requested_start": "2019-07-01"
@@ -46,7 +46,7 @@
       "last_session": "2020-06-30",
       "raw_response_bytes": 17572,
       "raw_response_path": "data/reference/source_documents/nifty50_tri/nifty50_tri_2020-01-01_2020-06-30.json",
-      "raw_response_sha256": "8ce4961a19025fd4f6f73dc70b11b102b6ab0ae2c62f7364ca450a436300ab44",
+      "raw_response_sha256": "5bc50c30935fb7111284d83ee9f4be767ff2fe79df7af6de22aa1e7ce261ed4d",
       "record_count": 123,
       "requested_end": "2020-06-30",
       "requested_start": "2020-01-01"
@@ -56,7 +56,7 @@
       "last_session": "2020-12-31",
       "raw_response_bytes": 18431,
       "raw_response_path": "data/reference/source_documents/nifty50_tri/nifty50_tri_2020-07-01_2020-12-31.json",
-      "raw_response_sha256": "a883c38b5971952d421bc708c39c7bde51e4160d6bc577e39a4fed0043f9bc21",
+      "raw_response_sha256": "3fec02082b7dda9bf8fbdea80bab3776bd8a0ebad895ae809a8701b958637db2",
       "record_count": 129,
       "requested_end": "2020-12-31",
       "requested_start": "2020-07-01"
@@ -66,7 +66,7 @@
       "last_session": "2021-06-30",
       "raw_response_bytes": 17435,
       "raw_response_path": "data/reference/source_documents/nifty50_tri/nifty50_tri_2021-01-01_2021-06-30.json",
-      "raw_response_sha256": "21bd2e14b5bffeee5b99f94885c6e37107059e3170d987494ec3c7925406a3d0",
+      "raw_response_sha256": "598993713cc6db548cb68e7ab466f58f81e825903a70d1473124c6efbdad5578",
       "record_count": 122,
       "requested_end": "2021-06-30",
       "requested_start": "2021-01-01"
@@ -76,7 +76,7 @@
       "last_session": "2021-12-31",
       "raw_response_bytes": 18004,
       "raw_response_path": "data/reference/source_documents/nifty50_tri/nifty50_tri_2021-07-01_2021-12-31.json",
-      "raw_response_sha256": "06347ff57a2107d2f2d887e161fcac3730e283ec9a7c731569a67278fa325915",
+      "raw_response_sha256": "478a54e3b7ddd16f107724460e8a8545bdd1f68f6bee7e4a264578b6ca9ce871",
       "record_count": 126,
       "requested_end": "2021-12-31",
       "requested_start": "2021-07-01"
@@ -86,7 +86,7 @@
       "last_session": "2022-06-30",
       "raw_response_bytes": 17577,
       "raw_response_path": "data/reference/source_documents/nifty50_tri/nifty50_tri_2022-01-01_2022-06-30.json",
-      "raw_response_sha256": "bcebe0090408503590eeb415b9483cabdf7849fac99b79c58e8e9e5cb71caaa1",
+      "raw_response_sha256": "d75af35a7dcbad36d171c3cadcb99973605fdf6442957b50fe532b52584669df",
       "record_count": 123,
       "requested_end": "2022-06-30",
       "requested_start": "2022-01-01"
@@ -96,7 +96,7 @@
       "last_session": "2022-12-30",
       "raw_response_bytes": 17861,
       "raw_response_path": "data/reference/source_documents/nifty50_tri/nifty50_tri_2022-07-01_2022-12-31.json",
-      "raw_response_sha256": "45e0792f8547a3c0de42bf5d4048d37b929e0e20aaf8d9a3c2758201aec5f74c",
+      "raw_response_sha256": "c9ea72099d4a2c8a0e2924c31dc26e348448d20bfe8d4fbff4104437e2a341ed",
       "record_count": 125,
       "requested_end": "2022-12-31",
       "requested_start": "2022-07-01"
@@ -106,7 +106,7 @@
       "last_session": "2023-06-30",
       "raw_response_bytes": 17435,
       "raw_response_path": "data/reference/source_documents/nifty50_tri/nifty50_tri_2023-01-01_2023-06-30.json",
-      "raw_response_sha256": "6b0affb9e3e2623fd1894e82fdd0494ffeb42dd2982068d59b936ee9788dbe76",
+      "raw_response_sha256": "c9e00de596d8b377ace2c24d2b4254b690bae33ebd2b2eff9c4622f802fd6c4e",
       "record_count": 122,
       "requested_end": "2023-06-30",
       "requested_start": "2023-01-01"
@@ -116,7 +116,7 @@
       "last_session": "2023-12-29",
       "raw_response_bytes": 17718,
       "raw_response_path": "data/reference/source_documents/nifty50_tri/nifty50_tri_2023-07-01_2023-12-31.json",
-      "raw_response_sha256": "fa134f3677b6e01107b7c96e6563de3d22cee704a173260dfff794f0701810b0",
+      "raw_response_sha256": "b46c1fdb0f216afb9d1ad2525b6393d9ae8e492a8a8b1559f6e3242b45804037",
       "record_count": 124,
       "requested_end": "2023-12-31",
       "requested_start": "2023-07-01"
@@ -126,7 +126,7 @@
       "last_session": "2024-06-28",
       "raw_response_bytes": 17576,
       "raw_response_path": "data/reference/source_documents/nifty50_tri/nifty50_tri_2024-01-01_2024-06-30.json",
-      "raw_response_sha256": "076b7e66e467a663a105171a9b361013130ed543567917bcc4b4ded12ed5e0bd",
+      "raw_response_sha256": "94accbf877c8a65f97bf57e455801f6f54510ee6d735298c404e60c4f5c18526",
       "record_count": 123,
       "requested_end": "2024-06-30",
       "requested_start": "2024-01-01"
@@ -136,7 +136,7 @@
       "last_session": "2024-12-31",
       "raw_response_bytes": 18009,
       "raw_response_path": "data/reference/source_documents/nifty50_tri/nifty50_tri_2024-07-01_2024-12-31.json",
-      "raw_response_sha256": "b47f8f47ecff953ce54dd1954735137dde486e8c9afc34786cf6cd12e9ca308b",
+      "raw_response_sha256": "c8a9b258d752d31d03171fbf189f4035be9eef473eaf9b1da6732e4d03edf9b3",
       "record_count": 126,
       "requested_end": "2024-12-31",
       "requested_start": "2024-07-01"
@@ -156,8 +156,8 @@
   "record_count": 1734,
   "requested_end": "2024-12-31",
   "requested_start": "2018-01-01",
-  "retrieved_at_ist": "2026-12-15T02:41:32.022079+05:30",
-  "retrieved_at_utc": "2026-12-14T21:11:32.022079+00:00",
+  "retrieved_at_ist": "2026-12-21T17:30:13.425920+05:30",
+  "retrieved_at_utc": "2026-12-21T12:00:13.425920+00:00",
   "reviewer": null,
   "series": "Total Returns Index (gross TRI)",
   "source_authenticity_review": "PENDING",
